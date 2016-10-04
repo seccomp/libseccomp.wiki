@@ -1,0 +1,1 @@
+This wiki page is licensed according to the libseccomp [source license](https://github.com/seccomp/libseccomp/blob/master/LICENSE).
