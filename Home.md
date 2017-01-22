@@ -4,7 +4,7 @@ The libseccomp library provides an easy to use, platform independent, interface 
 
 ## Source Repository
 
-The current source repository lives here on [Github](https://github.com/seccomp/libseccomp), but previously the code was hosted on [SourceForge](http://sourceforge.net/projects/libseccomp) for a number of years.  All new submissions should be based on the current Github repository.
+The current source repository lives here on [GitHub](https://github.com/seccomp/libseccomp), but previously the code was hosted on [SourceForge](http://sourceforge.net/projects/libseccomp) for a number of years.  All new submissions should be based on the current GitHub repository.
 
 ## Mailing List
 
